@@ -1,7 +1,7 @@
 # Overview
 > Lets make settings less confusing!
 
-Update v1.0.0 of Kai introduced server settings. Here is every settings Kai currently has for your server in more detail. This page will also get updated as more settings are added. To change settings on the server you first have to be a admin or have the `Manage Server` permission. Then you type the following line in any text channel.
+Update v1.0.0 of Kai introduced server settings. Here is every setting Kai currently has for your server in more detail. This page will also get updated as more settings are added. To change settings on the server you first have to be a admin or have the `Manage Server` permission. Then you type the following line in any text channel.
 ```
 /settings <The setting you want to change> <Change the setting to>
 ```
@@ -10,10 +10,9 @@ You can view all the current settings with:
 /settings view
 ```
 
-# Settings
 Here is a list of all the current settings as well as more detail around them.
 
-**adBlock**
+# adBlock
 ```
 /settings adBlock false
 ```
@@ -23,7 +22,7 @@ The setting can have values:
 - "`true`" enables the setting.
 - "`false`" disables the setting.
 
-**autoMod**
+# autoMod
 ```
 /settings autoMod 3
 ```
@@ -35,7 +34,7 @@ The setting can have values:
 - "`2`" For PG channels.
 - "`3`" For kids channels.
 
-**blacklistChannel**
+# blacklistChannel
 ```
 /settings blacklist
 ```
@@ -45,7 +44,7 @@ The setting can have values:
 - "`true`" added to the blacklist.
 - "`false`" removes from the blacklist.
 
-**blockWord**
+# blockWord
 ```
 /settings blockWord Kai 3
 ```
@@ -63,7 +62,7 @@ When selecting moderation level, remember channel levels:
 - "`2`" For PG channels.
 - "`3`" For kids channels.
 
-**botPrefix**
+# botPrefix
 ```
 /settings botPrefix !
 ```
@@ -71,7 +70,7 @@ Changes the prefix used to summon the bot.
 
 The setting can have only one value: `<New Character>`
 
-**debugMode**
+# debugMode
 ```
 /settings debugMode false
 ```
@@ -81,7 +80,7 @@ The setting can have values:
 - "`true`" enables the setting.
 - "`false`" disables the setting.
 
-**modLog**
+# modLog
 ```
 /settings modLog false
 ```
@@ -91,7 +90,7 @@ The setting can have values:
 - "`true`" enables the setting and sets the current channel as the log.
 - "`false`" disables the setting removes the channel from being the log.
 
-**removeCommands**
+# removeCommands
 ```
 /settings removeCommands false
 ```
@@ -101,7 +100,7 @@ The setting can have values:
 - "`true`" enables the setting.
 - "`false`" disables the setting.
 
-**spamFilter**
+# spamFilter
 ```
 /settings spamFilter true
 ```
