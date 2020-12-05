@@ -85,7 +85,7 @@ The setting can have values:
 ```
 /settings modLog false
 ```
-Will send a copy of the message AutoMod blocked and the reason why in a specified channel.
+Will send a copy of the message AutoMod blocked and the reason why in a specified channel. Automatically blacklists the channel for mod logs.
 
 The setting can have values:
 - "`true`" enables the setting and sets the current channel as the log.
