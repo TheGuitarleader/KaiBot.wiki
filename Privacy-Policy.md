@@ -28,4 +28,5 @@ All data is password protected and stored locally on my own server that hosts Ka
 
 # KaiBot Service User Agreement
 If you, the user, do not agree with any policies outlined in this agreement, you have the right to ask for removal of your data. To request that data I store to be deleted from our database, please send an email to business@guitarleader.net. Please include your Discord User ID. (Ex: 123456789101112131)
+
 Last Updated: **December 9 2020**
